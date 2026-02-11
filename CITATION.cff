@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work in academic research, please cite it."
+title: "AIGSAS: Adaptive Intelligent Gesture-to-Semantics Assistive System"
+type: software
+authors:
+  - family-names: "Kar"
+    given-names: "Debashish"
+  - family-names: "Agrawal"
+    given-names: "Samiksha"
+  - family-names: "Panda"
+    given-names: "Avisikta"
+  - family-names: "Padhy"
+    given-names: "Marichika"
+  - family-names: "Dash"
+    given-names: "Nigam Prasad"
+  - family-names: "YOUR_SURNAME"
+    given-names: "YOUR_GIVEN_NAME"
+date-released: "2026-02-11"
+license: "MIT"
+repository-code: "https://github.com/YOUR_GITHUB_ORG_OR_USER/aigsas"
+keywords:
+  - assistive-technology
+  - gesture-recognition
+  - wearable-computing
+  - embedded-ml
+  - smart-home
